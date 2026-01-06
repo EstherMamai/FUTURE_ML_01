@@ -1,0 +1,39 @@
+# Exclude temporary/generated files not part of assignment deliverables
+cell_dump.txt
+cell_dump_utf8.txt
+cells_list.txt
+cells_list_new.txt
+POWERBI_DASHBOARD_GUIDE.md
+PROJECT_SUMMARY.md
+.github/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep assignment deliverables:
+# - notebooks/
+# - data/
+# - README.md
+# - requirements.txt
