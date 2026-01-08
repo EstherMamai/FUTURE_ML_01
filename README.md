@@ -46,11 +46,14 @@ FUTURE_ML_01/
 │       └── sales_forecasts_complete.xlsx    # Excel file with all sheets
 │
 ├── notebooks/
-│   └── sales_forecasting.ipynb              # Main analysis notebook
+│   └── sales_forecasting_clean.ipynb        # Main analysis notebook
 │
-├── POWERBI_DASHBOARD_GUIDE.md               # Comprehensive Power BI setup guide
+├── dashboards/
+│   ├── Sales_Forecasting_ Dashboard.pbix    # Power BI dashboard file
+│   └── screenshots/                         # Dashboard screenshots
+│
 ├── README.md                                # This file
-└── requirements.txt                         # Python dependencies (to be created)
+└── requirements.txt                         # Python dependencies
 ```
 
 ---
@@ -82,10 +85,10 @@ pip install -r requirements.txt
 3. **Run the Jupyter Notebook**:
 
 ```bash
-jupyter notebook notebooks/sales_forecasting.ipynb
+jupyter notebook notebooks/sales_forecasting_clean.ipynb
 ```
 
-4. **Execute all cells** to generate forecasts and export files
+4. **Execute all cells** to generate forecasts and export files (already completed)
 
 ---
 
@@ -190,26 +193,31 @@ jupyter notebook notebooks/sales_forecasting.ipynb
 
 ## 🎨 Power BI Dashboard
 
-### Implementation
-Follow the comprehensive guide in **`POWERBI_DASHBOARD_GUIDE.md`** for:
-- Step-by-step dashboard creation
-- Recommended visualizations and layouts
-- DAX measures and calculations
-- Design best practices
-- Mobile optimization
+### Pre-Built Dashboard
+A complete Power BI dashboard is available at **`dashboards/Sales_Forecasting_ Dashboard.pbix`**
 
-### Recommended Visualizations
-1. **Executive Summary**: KPIs, trend lines, regional/category breakdowns
-2. **Regional Analysis**: Maps, performance matrices, drill-through details
-3. **Category Deep Dive**: Treemaps, scatter plots, forecast tables
-4. **Seasonality**: Heatmaps, quarterly trends, monthly patterns
-5. **Forecast Details**: Confidence intervals, model performance, scenarios
+This dashboard includes:
+- **Executive Summary**: KPIs, trend lines, regional/category breakdowns
+- **Regional Analysis**: Maps, performance matrices, drill-through details
+- **Category Deep Dive**: Treemaps, scatter plots, forecast tables
+- **Seasonality**: Heatmaps, quarterly trends, monthly patterns
+- **Forecast Details**: Confidence intervals, model performance, scenarios
 
-### Quick Import
+### Screenshots
+Dashboard screenshots are available in the **`dashboards/screenshots/`** folder for preview.
+
+### Using the Dashboard
+1. Open `dashboards/Sales_Forecasting_ Dashboard.pbix` in Power BI Desktop
+2. Refresh data if needed (already connected to forecast files)
+3. Explore interactive visualizations and insights
+4. Customize as needed for your specific requirements
+
+### Building Your Own Dashboard
+If you prefer to create a custom dashboard:
 1. Open Power BI Desktop
 2. Get Data → CSV
 3. Select `data/powerbi_exports/master_sales_forecast.csv`
-4. Create visualizations as per guide
+4. Create visualizations using the recommended layouts above
 
 ---
 
@@ -345,8 +353,8 @@ Contributions are welcome! Areas for contribution:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
----
-
+--- (`notebooks/sales_forecasting_clean.ipynb`)
+2. Explore the pre-built Power BI dashboard (`dashboards/Sales_Forecasting_ Dashboard.pbix`)
 ## 📞 Contact & Support
 
 For questions, suggestions, or issues:
@@ -377,7 +385,7 @@ For questions, suggestions, or issues:
 - [x] Data exploration and analysis
 - [x] Time series aggregation
 - [x] Feature engineering
-- [x] Prophet model training (Overall + Segmented)
+- [x] Interactive Power BI dashboard with visualizationsOverall + Segmented)
 - [x] 24-month forecasts with confidence intervals
 - [x] Power BI export files (CSV & Excel)
 - [x] Business insights and recommendations
